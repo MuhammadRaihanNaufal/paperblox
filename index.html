@@ -248,6 +248,12 @@
         .team-member { background: rgba(255,255,255,0.05); padding: 30px; border-radius: 20px; }
         .member-photo { width: 130px; height: 130px; border-radius: 50%; background: #fff; margin: 0 auto 20px; overflow: hidden; border: 4px solid var(--accent); }
         .member-photo img { width: 100%; height: 100%; object-fit: cover; }
+        @media screen and (min-width: 1280px) {
+            .team-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+            .team-member { padding: 30px 10px; container-type: inline-size; }
+            .team-member h3 { white-space: nowrap; font-size: min(1.1rem, 5.8cqw); }
+        }
+
 
         .contact { background: var(--bg); padding-top: 80px; }
         .contact-container { display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-top: 50px; }
